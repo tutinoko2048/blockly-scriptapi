@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+}
+
+.app {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.workspace {
+  flex: 1;
+  width: 100%;
+  min-height: 500px;
+  background-color: #1e1e1e;
+  border: 2px solid #444;
+}
+
+/* Blockly input fields dark theme */
+.blocklyText,
+.blocklyEditableText,
+.blocklyHtmlInput {
+  color: #000 !important;
+}
+
+.blocklyHtmlInput {
+  background-color: #ffffff !important;
+  border: 1px solid #888 !important;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+
+/* Blockly dropdown menus */
+.blocklyDropDownDiv {
+  background-color: #2d2d2d !important;
+  border: 1px solid #555 !important;
+  border-radius: 4px;
+}
+
+.blocklyMenuItem {
+  color: #cccccc !important;
+}
+
+.blocklyMenuItem:hover {
+  background-color: #094771 !important;
+}
+
+.blocklyMenuItemCheckbox {
+  color: #cccccc !important;
+}
